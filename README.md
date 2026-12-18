@@ -1,19 +1,25 @@
 Hi, I'm Kristóf.
 
-I do full-stack work in Next.js/React/TypeScript and fix PCs on the side. I'm based in Bad Aussee, Austria, and build websites for small businesses in the region.
-
-**What I'm working on**
-
-- **[blender5-collada](https://github.com/likeBloodMoon/blender5-collada)**: brings Blender 4.5's Collada (.dae) import/export back to Blender 5, plus BeamNG .cdae import. Tested against real Blender 4.5.1 and all 6,319 .cdae files shipped with BeamNG.
-- **[eaa-kit](https://github.com/likeBloodMoon/eaa-kit)**: a CLI that audits Astro and Next sites against WCAG 2.2 AA, for the EU Accessibility Act.
-- **[Pulseboard](https://github.com/likeBloodMoon/pulseboard)**: a self-hosted dashboard for monitoring my own machines (still rough).
-
-**Also here**
-
-- **[Pillar Pod Digital Gauges](https://github.com/likeBloodMoon/Pillar-Pod-Digital-Gauges)**: a BeamNG.drive mod with digital pillar gauges and a digital cluster for the Covet and 200BX.
-- **[pc-powershelltools](https://github.com/likeBloodMoon/pc-powershelltools)**: PowerShell tools for Windows maintenance.
-
+I build web, Windows and modding tools, and websites for small businesses around Bad Aussee, Austria.
 Most of what's here started because I needed it for something.
+
+### BeamNG.drive and Blender
+
+- **[collada-io](https://github.com/likeBloodMoon/blender5-collada)**: Collada (.dae) import/export for Blender 5, which dropped it. Imports BeamNG cars straight from the game's zip, paint and wheels included. On [Blender Extensions](https://extensions.blender.org/add-ons/collada-io/), featured on [BlenderNation](https://www.blendernation.com/2026/12/03/collada-dae-import-and-export-for-blender-5-with-beamng-drive-vehicle-support/).
+- **[BeamGraph](https://github.com/likeBloodMoon/BeamGraph)**: sourced notes, a mod linter and an AI agent pack for BeamNG modding. [Read it online](https://likebloodmoon.github.io/BeamGraph/).
+- **[Pillar Pod Digital Gauges](https://github.com/likeBloodMoon/Pillar-Pod-Digital-Gauges)**: digital pillar gauges and a digital cluster for the Covet and 200BX. [On the BeamNG repo](https://www.beamng.com/resources/pillar-pod-digital-gauges.40320/).
+
+### Windows
+
+- **[PC Tools](https://github.com/likeBloodMoon/pctools)**: Windows maintenance and diagnostics in one Rust exe. Shows every change before making it, and can undo it. [Docs](https://pctools-docs.vercel.app).
+- **[Scrutineer](https://github.com/likeBloodMoon/Scrutineer)**: a fast native launcher and mod manager for Assetto Corsa, in Rust (pre-beta).
+
+### EU web compliance
+
+- **[eaa-kit](https://github.com/likeBloodMoon/eaa-kit)**: audits a site for WCAG 2.2 AA and writes the accessibility statement for 15 EU countries. [Website](https://eaa-kit.vercel.app).
+- **[euready](https://github.com/likeBloodMoon/euready)**: checks a repo against the Accessibility Act, the Cyber Resilience Act and AI Act Art. 50, from the terminal or your coding agent.
+
+If something of mine is useful to you, there's a [Ko-fi](https://ko-fi.com/likebloodmoon).
 
 <!---
 likeBloodMoon/likeBloodMoon is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
