@@ -1,3 +1,5 @@
+<img src="github-banner.png" alt="BloodMoon, over a copper-red moon in eclipse" width="100%">
+
 Hi, I'm Kristóf.
 
 I build web, Windows and modding tools, and websites for small businesses around Bad Aussee, Austria.
